@@ -66,8 +66,8 @@
       modules = [
         ./home.nix
         {
-          home.username = "lewis";
-          home.homeDirectory = "/home/lewis";
+          home.username = "lewisblackburn";
+          home.homeDirectory = "/home/lewisblackburn";
         }
       ];
     };
