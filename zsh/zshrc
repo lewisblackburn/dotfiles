@@ -3,7 +3,10 @@
 
 # tmux: every Ghostty window opens in it, so the cmd keys make tmux tabs.
 # `exit` in the last tab drops back to a plain shell.
-[[ -z $TMUX && $TERM_PROGRAM == ghostty ]] && tmux new -A -s main
+# Only the first window takes "main"; a second window on it would mirror the first.
+if [[ -z $TMUX && $TERM_PROGRAM == ghostty ]]; then
+  tmux list-clients -t main 2>/dev/null | grep -q . && tmux new || tmux new -A -s main
+fi
 
 # Environment
 export EDITOR=nvim
