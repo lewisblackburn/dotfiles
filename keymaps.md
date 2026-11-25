@@ -73,6 +73,7 @@ Ghostty always starts inside tmux, and its own `ctrl+shift+t` / `ctrl+shift+n` a
 | `space du`                           | Debugger panels on / off                                     |
 | `space dt`                           | Stop debugger                                                |
 | `space tt` / `space tr`              | Java: run tests in file / nearest test                       |
+| `space ghd`                          | Git diff of the current file against the index               |
 | `space cm`                           | Mason (installed language tools)                             |
 | `ctrl+/`                             | Terminal on / off (floating, project root)                   |
 | `space D`                            | Database UI (connections from `~/.config/zsh/.env`)          |
