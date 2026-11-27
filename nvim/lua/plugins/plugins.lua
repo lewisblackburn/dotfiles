@@ -50,6 +50,27 @@ return {
     },
   },
 
+  -- Side by side git diffs and file history; LazyVim has no extra for it.
+  {
+    "sindrets/diffview.nvim",
+    cmd = { "DiffviewOpen", "DiffviewFileHistory" },
+    keys = {
+      {
+        "<leader>gv",
+        function()
+          if require("diffview.lib").get_current_view() then
+            vim.cmd("DiffviewClose")
+          else
+            vim.cmd("DiffviewOpen")
+          end
+        end,
+        desc = "Diffview open / close",
+      },
+      { "<leader>gV", "<cmd>DiffviewFileHistory %<cr>", desc = "Diffview file history" },
+      { "<leader>gm", "<cmd>DiffviewOpen origin/main...HEAD<cr>", desc = "Diffview branch vs main" },
+    },
+  },
+
   -- Ctrl+Space never reaches nvim here, so ctrl+j opens completion in insert mode.
   {
     "saghen/blink.cmp",
