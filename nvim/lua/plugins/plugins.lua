@@ -3,7 +3,11 @@ local java = vim.fn.expand("~/.local/share/mise/installs/java")
 
 return {
   -- Theme: Gruvbox, to match Ghostty, tmux and the prompt.
-  { "ellisonleao/gruvbox.nvim" },
+  -- Changed words in a diff get a muted background only, so the code keeps its syntax colours.
+  {
+    "ellisonleao/gruvbox.nvim",
+    opts = { overrides = { DiffText = { bg = "#6b5f22", fg = "NONE" } } },
+  },
   { "LazyVim/LazyVim", opts = { colorscheme = "gruvbox" } },
 
   -- File explorer opens on the right.
@@ -54,6 +58,7 @@ return {
   {
     "sindrets/diffview.nvim",
     cmd = { "DiffviewOpen", "DiffviewFileHistory" },
+    opts = { enhanced_diff_hl = true },
     keys = {
       {
         "<leader>gv",
