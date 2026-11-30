@@ -22,9 +22,6 @@ return {
     },
   },
 
-  -- Indent with tabs or spaces to match whatever the file already uses.
-  { "NMAC427/guess-indent.nvim", opts = {} },
-
   -- TypeScript server never formats: ESLint and Prettier use the repo's own rules.
   {
     "neovim/nvim-lspconfig",

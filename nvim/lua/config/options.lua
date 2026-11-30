@@ -9,7 +9,7 @@ vim.g.lazyvim_prettier_needs_config = true
 -- Avro schemas are JSON.
 vim.filetype.add({ extension = { avsc = "json" } })
 
--- Indent with 4 spaces by default; guess-indent still follows files that use something else.
+-- Indent with 4 spaces by default.
 vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
 vim.opt.expandtab = true
