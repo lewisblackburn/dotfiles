@@ -22,6 +22,9 @@ return {
     },
   },
 
+  -- Claude opens on the left: two Snacks splits on the same edge get stacked and squash each other.
+  { "coder/claudecode.nvim", opts = { terminal = { split_side = "left" } } },
+
   -- TypeScript server never formats: ESLint and Prettier use the repo's own rules.
   {
     "neovim/nvim-lspconfig",
