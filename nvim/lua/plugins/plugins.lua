@@ -10,6 +10,9 @@ return {
   },
   { "LazyVim/LazyVim", opts = { colorscheme = "gruvbox" } },
 
+  -- Indent follows the repo (tabs in dx-admin-portal-service, spaces in MatchDay); a new file copies its neighbours.
+  { "tpope/vim-sleuth" },
+
   -- File explorer opens on the right.
   {
     "folke/snacks.nvim",
