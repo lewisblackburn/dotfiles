@@ -61,7 +61,19 @@ return {
   {
     "sindrets/diffview.nvim",
     cmd = { "DiffviewOpen", "DiffviewFileHistory" },
-    opts = { enhanced_diff_hl = true },
+    -- Closing it unmaps its <leader>ca/cA/co, deleting LazyVim's LSP maps too, so they move to cu/ce/cE.
+    opts = function()
+      local a = require("diffview.actions")
+      return {
+        enhanced_diff_hl = true,
+        keymaps = { view = {
+          { "n", "<leader>ca", false }, { "n", "<leader>cA", false }, { "n", "<leader>co", false },
+          { "n", "<leader>cu", a.conflict_choose("ours") },
+          { "n", "<leader>ce", a.conflict_choose("all") },
+          { "n", "<leader>cE", a.conflict_choose_all("all") },
+        } },
+      }
+    end,
     keys = {
       {
         "<leader>gv",
