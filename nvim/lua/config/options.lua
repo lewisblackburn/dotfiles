@@ -9,7 +9,7 @@ vim.g.lazyvim_prettier_needs_config = true
 -- Avro schemas are JSON.
 vim.filetype.add({ extension = { avsc = "json" } })
 
--- 4 spaces only when vim-sleuth finds nothing to follow.
+-- Tabs, 4 wide, when vim-sleuth finds nothing to follow.
 vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
-vim.opt.expandtab = true
+vim.opt.expandtab = false

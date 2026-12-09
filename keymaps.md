@@ -65,6 +65,7 @@ Ghostty always starts inside tmux, and its own `ctrl+shift+t` / `ctrl+shift+n` a
 | `ctrl+h` `j` `k` `l`                 | Move between splits and tmux panes                           |
 | `space space` / `space /`            | Find file / search text in project                           |
 | `gd` / `gr` / `K`                    | Go to definition / references / hover docs                   |
+| `space cd` / `]d` / `[d`             | Full diagnostic for the line / next / previous diagnostic    |
 | `space ca` / `space cr`              | Code action (imports, fixes) / rename                        |
 | `space cf`                           | Format file (no format on save)                              |
 | `space db`                           | Toggle breakpoint                                            |

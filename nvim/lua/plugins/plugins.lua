@@ -10,7 +10,7 @@ return {
   },
   { "LazyVim/LazyVim", opts = { colorscheme = "gruvbox" } },
 
-  -- Indent follows the repo (tabs in dx-admin-portal-service, spaces in MatchDay); a new file copies its neighbours.
+  -- Indent follows the file, or for a new file its nearest neighbours.
   { "tpope/vim-sleuth" },
 
   -- File explorer opens on the right.
